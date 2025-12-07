@@ -70,7 +70,7 @@ if __name__ == "__main__":
         print("GEMINI_API_KEY not found in environment variables.")
         api_key = input("Please enter your Gemini API Key: ").strip()
 
-    ticket_excel_path = r"C:\Users\monis\Downloads\Test.xlsx"
+    ticket_excel_path = f"{os.getenv("DIRECTORY")}"
     
     if not os.path.exists(ticket_excel_path):
          print(f"File not found: {ticket_excel_path}")
